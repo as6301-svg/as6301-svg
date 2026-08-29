@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently studying in SRM KTR<br>Passionate about building real-world projects<br>Building scalable and practical applications<br>Always learning and improving
+Passionate about building real-world projects<br>Building scalable and practical applications<br>Always learning and improving
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-srivastava-68766b351/)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:srivastava.ayush2007@gmail.com) 
